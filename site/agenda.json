@@ -1,6 +1,6 @@
 {
   "source": "https://e2emvc.com/",
-  "updatedAt": "2026-10-19T12:25:04Z",
+  "updatedAt": "2026-12-08T15:52:48Z",
   "days": [
     {
       "date": "2026-10-15",
@@ -12,12 +12,10 @@
           "end": "10:00",
           "kind": "talk",
           "title": "Recap, intro and basic AI concepts",
-          "description": "In this session we'll ensure we have a common language to discuss the matters at hand, going over the fundamental concepts of AI such as agents, skills, MCP server and others. For those who missed the previous AI Masterclass, we'll summarize the previous discussions and lay the fundation for the day's agenda.",
+          "description": "In this session we'll ensure we have a common language to discuss the matters at hand, going over the fundamental concepts of AI such as agents, skills, MCP server and others. For those who missed the previous AI Masterclass, we'll summarize the previous discussions and lay the foundation for the day's agenda.",
           "speakers": [
             {
-              "name": "Chris Twiest",
-              "bio": "Chris Twiest is the Solution Innovation Manager at ControlUp, where he leads the Innovation Guild — a cross-functional initiative focused on developing creative solutions for real-world customer challenges. With two decades of experience in managing, creating, and automating workspace environments, Chris combines deep technical expertise with a passion for building practical, scalable tools. In his role, he drives innovation across ControlUp’s platform by designing and prototyping new features, building in-product script libraries, and collaborating closely with customers, product managers, and the community. Chris is also a frequent blogger, speaker, and advocate for turning complex problems into streamlined workflows.",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/ChrisT-HD.webp/:/rs=w:240,h:240,cg:true,m"
+              "name": "Chris Twiest"
             }
           ]
         },
@@ -45,18 +43,9 @@
           "description": "This session offers the Masterclass participants a unique opportunity to assume the perspective of a builder of AI-based solutions. You will hear a summary of lessons learned, examples of concrete technology implementations and gain an understanding of future challenges that AI-based products in our field are facing.",
           "speakers": [
             {
-              "name": "Netanel Ofri",
-              "bio": "Netanel has worked as an Engineering Manager for ControlUp since 2022, and prior to that as a Full-Stack Developer since 2015. Netanel's primary responsibility is developing The ControlUp DEX AI chat assistant.",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/NatO-HD.jpg/:/rs=w:240,h:240,cg:true,m"
+              "name": "Netanel Ofri"
             }
           ]
-        },
-        {
-          "id": "15-lunch",
-          "start": "12:00",
-          "end": "13:00",
-          "kind": "break",
-          "title": "Lunch"
         },
         {
           "id": "15-building-an-ai-powered-client-side-auto-remediation-platform",
@@ -64,12 +53,10 @@
           "end": "14:00",
           "kind": "talk",
           "title": "Building an AI-powered client-side auto-remediation platform",
-          "description": "While AI-based analytic solutions greatly augment the diagnostic abilities of IT professionals, remediation of detected issues remains a central challenge in the EUC space. The strategic goal is to harness AI capabilites at the endpoint, close to where the issues occur and can be acted upon. In this session, we will describe the architecture and features of a client-side AI-based agent that helps diagnose and remediate common issues faced by our customers.",
+          "description": "While AI-based analytic solutions greatly augment the diagnostic abilities of IT professionals, remediation of detected issues remains a central challenge in the EUC space. The strategic goal is to harness AI capabilities at the endpoint, close to where the issues occur and can be acted upon. In this session, we will describe the architecture and features of a client-side AI-based agent that helps diagnose and remediate common issues faced by our customers.",
           "speakers": [
             {
-              "name": "Sam Legrand",
-              "bio": "Sam is Field CTO International at ControlUp, covering everything outside the Americas. Over 8 years at the company, he's moved from Presales in South EMEA into a role spanning deal support, competitive strategy, and partner enablement, always with a hands-on approach to the platform itself.\n\nBased in Marbella, Spain, Sam is French-speaking and gets by just fine in Spanish. He loves traveling and discovering new places, with a growing list of destinations still to tick off. Outside of work, he's kept on his toes by his daughter Erika, who tends to be right more often than he'd like to admit.",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
+              "name": "Sam Legrand"
             }
           ]
         },
@@ -82,9 +69,7 @@
           "description": "While most common implementations of AI-based solutions offer a chat-like interface, we are also examining different UI approaches aimed to address complex investigative use cases in the field of EUC. AI Spaces will be presented as an example of a knowledge management interface. We will also look at other future challenges that we're planning to address with AI-powered capabilities.",
           "speakers": [
             {
-              "name": "Chris Twiest",
-              "bio": "Chris Twiest is the Solution Innovation Manager at ControlUp, where he leads the Innovation Guild — a cross-functional initiative focused on developing creative solutions for real-world customer challenges. With two decades of experience in managing, creating, and automating workspace environments, Chris combines deep technical expertise with a passion for building practical, scalable tools. In his role, he drives innovation across ControlUp’s platform by designing and prototyping new features, building in-product script libraries, and collaborating closely with customers, product managers, and the community. Chris is also a frequent blogger, speaker, and advocate for turning complex problems into streamlined workflows.",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/ChrisT-HD.webp/:/rs=w:240,h:240,cg:true,m"
+              "name": "Chris Twiest"
             }
           ]
         },
@@ -94,7 +79,7 @@
           "end": "18:00",
           "kind": "talk",
           "title": "AI in EUC Show and Tell - open discussion",
-          "description": "Discussion and sessions by our Panel of Experts.\n\nIn this session, the Masterclass participants are invited to share and present their own AI-based products and experiments, answer questions and participate in an open discussion on the techincal challenges, roadmaps and expectations in this rapidly developing field."
+          "description": "Discussion and sessions by our Panel of Experts.\n\nIn this session, the Masterclass participants are invited to share and present their own AI-based products and experiments, answer questions and participate in an open discussion on the technical challenges, roadmaps and expectations in this rapidly developing field."
         }
       ]
     },
@@ -175,14 +160,7 @@
               "bio": "Jim is a Principal Program Manager at Microsoft focused on Windows 365 for Agents and enterprise AI integration. A long-standing member of the EUC community, he works with customers and partners to explore how AI and cloud technologies can transform application delivery and modern workplace environments. At E2EVC Malta, he is presenting “Growing a Second Brain,” sharing how he uses a practical, markdown-based Second Brain to keep knowledge, decisions, and AI-assisted work connected and useful. He also runs around a lot and drinks tea. LinkedIn https://www.linkedin.com/in/jimmoyle/ GitHub https://github.com/JimMoyle.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JMSH.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-15T12:15:23Z",
-            "what": [
-              "time"
-            ]
-          }
+          ]
         },
         {
           "id": "16-a-year-of-cvad-and-daas-intro",
@@ -197,14 +175,7 @@
               "bio": "Jason is a longtime member of the end-user computing community, technologist, advisor, and speaker with nearly three decades of experience across EUC, virtualization, cloud, automation, and security.\n\nOver the years, he has been recognized through several industry and community programs, including Citrix Technology Professional (CTP), VMware vExpert and EUC Champion, among others. Jason has worked with hundreds of enterprises around the world and has shared his experience at industry and community events across five continents.\n\nThroughout his career, Jason has remained closely involved with the EUC community, sharing practical experience and perspectives gained from working with customers, partners, and technology teams around the world. Today, he is also a product leader at Citrix, bringing both practitioner and product perspectives to the technologies he has spent much of his career working with.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JS-HD.png/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-15T12:15:23Z",
-            "what": [
-              "time"
-            ]
-          }
+          ]
         },
         {
           "id": "16-implementing-microsoft-entra-private-access-for-1000-users-a",
@@ -222,14 +193,7 @@
               "name": "Gerjon Kunst",
               "bio": "Gerjon CTO@RawWorks| Micosoft MVP | AI| EUC| CLOUD| MCT | CTA .\n\nGerjon is CTO at RawWorks in het Netherlands, focusing on AI, future Workspace and Cloud. He has been awarded the Microsoft MVP tile for his work in AI. Gerjon has 25 years of experience in the IT business starting as a system engineer working his way up to a IT pro with broad and in depth knowledge of AI, Workspace and Cloud. Gerjon is a known presenter on Expertslive, Azure/M365/Citrix User Groups and E2EVC. He has a Podcast called the Impact of AI: Explored with James 'O Regan and as he is a Microsoft Certified Trainer you might have met him in a classroom somewhere."
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-15T12:15:23Z",
-            "what": [
-              "title"
-            ]
-          }
+          ]
         },
         {
           "id": "16-practical-enterprise-ai-adoption",
@@ -243,11 +207,7 @@
               "bio": "Denise is an AI and business expert, data scientist, lecturer, executive educator and entrepreneur based in Malta. Her work spans artificial intelligence, data science, business transformation, emerging technologies, education and strategic advisory, helping organisations translate complex technology into practical business value. She is also actively involved in public speaking, professional education, research and innovation, with experience addressing both academic and industry audiences. Denise combines technical expertise with hands-on entrepreneurial experience across technology, education and digital ventures. She is particularly interested in the intersection of AI, data, innovation and the future of business and education.\n\nLinkedIn: Denise De Gaetano on LinkedIn",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/DGD-HD.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-15T12:10:21Z"
-          }
+          ]
         },
         {
           "id": "16-the-next-wave-of-avd-and-windows-365-adoption-intro",
@@ -262,14 +222,7 @@
               "bio": "is a Product Marketing Manager and Community Lead at Liquidware, bringing 21 years of End User Computing (EUC) experience across the realities of desktops, VDI, and the day-to-day grind of keeping users productive.\n\nHe combines deep technical credibility with commercial storytelling: turning complex EUC challenges into clear messaging that resonates with IT teams, leaders, and partners.\n\nHe is active in the wider EUC community, regularly collaborating with peers across the industry and speaking at events such as E2EVC.\n\nIn February 2024, James and Gerjon Kunst launched an AI podcast: The Impact of AI: Explored. The goal is simple: cut through the hype, translate what’s real into plain language, and help IT and EUC professionals make better decisions about AI based on practical experience, not vendor noise.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-15T12:15:23Z",
-            "what": [
-              "time"
-            ]
-          }
+          ]
         },
         {
           "id": "16-beyond-intune-smarter-workspace-app-control-with-appventix-i",
@@ -284,11 +237,7 @@
               "bio": "As Technology Solutions Strategist, Ingmar bridges technology, product, and business by helping customers modernize their digital workspace. He contribute to product strategy, support strategic customer engagements, and drive technical go-to-market initiatives.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/IVHD.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T10:20:14Z"
-          }
+          ]
         },
         {
           "id": "16-ai-hype-vs-reality-2026-edition-intro-session",
@@ -477,14 +426,7 @@
               "bio": "Thomas is a Microsoft MVP, NVIDIA Enterprise Platform Advisor (NEPA), Former Citrix Technology Professional (CTP), and founder of Poppelgaard.com ApS. He specializes in GPU-accelerated EUC, Azure Virtual Desktop, Windows 365, and large-scale automation using platforms such as Hydra and Nerdio.\n\nThomas is a frequent international speaker and conference organizer (EUCtech Denmark, Experts Live Denmark) and works hands-on with complex enterprise and MSP environments across healthcare, defense, manufacturing, and reinsurance.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/TPop.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "title"
-            ]
-          }
+          ]
         },
         {
           "id": "17-beyond-the-portal-native-avd-orchestration-without-third-par",
@@ -501,14 +443,7 @@
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/GL-a1a2bea.jpg/:/rs=w:240,h:240,cg:true,m"
             }
           ],
-          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/GL-a1a2bea.jpg/:/rs=w:240,h:240,cg:true,m",
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "time"
-            ]
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/GL-a1a2bea.jpg/:/rs=w:240,h:240,cg:true,m"
         },
         {
           "id": "17-post-quantum-cryptography-pqc-a-new-encryption-era-till-2030",
@@ -551,11 +486,7 @@
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JeroenM.jpeg/:/rs=w:240,h:240,cg:true,m"
             }
           ],
-          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JeroenM.jpeg/:/rs=w:240,h:240,cg:true,m",
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JeroenM.jpeg/:/rs=w:240,h:240,cg:true,m"
         },
         {
           "id": "17-from-idea-to-demo-how-ai-helped-deliver-session-recording-at",
@@ -571,14 +502,7 @@
               "bio": "is Vice President of Engineering with over 30 years of experience in End User Computing (EUC), spanning technologies from IBM mainframe environments to modern cloud and enterprise platforms. Throughout his career, he has led the design and delivery of software solutions across a wide range of technologies and industries. Passionate about software development and engineering excellence, Paul combines deep technical expertise with extensive leadership experience to help organizations innovate, scale, and deliver impactful customer outcomes.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/PGAF-HD.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "room"
-            ]
-          }
+          ]
         },
         {
           "id": "17-azure-virtual-desktop-hybrid-why-what-and-how-much",
@@ -594,11 +518,7 @@
               "bio": "Markus is a Lead Solution Expert at braincon and is based in Germany's Black Forest region with more than 20 years of experience in IT and End User Computing (EUC). He is a co-founder of EUCforumDE, an active member of the World of EUC and ControlUp Communities, and a Nerdio Valued Professional (NVP). When he's not helping customers design and optimize modern workplace solutions, he enjoys spending time with his two kids at Europa-Park, which he still believes would be a perfect location for an future E2E event.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/MZHD.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          ]
         },
         {
           "id": "17-deep-dive-cup",
@@ -608,16 +528,7 @@
           "kind": "talk",
           "title": "Deep dive cup",
           "description": "1.5 hour of Deep dive into ControlUp",
-          "speakers": [
-            {
-              "name": "Sam Legrand",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
-            }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
         },
         {
           "id": "17-enabling-ai-agents-to-operate-desktop-applications-like-peop",
@@ -632,16 +543,7 @@
               "name": "Andrew Morgan",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/AWM.png/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "time",
-              "room",
-              "title"
-            ]
-          }
+          ]
         },
         {
           "id": "17-beyond-intune-smarter-workspace-app-control-with-appventix-i",
@@ -667,16 +569,7 @@
           "kind": "talk",
           "title": "Cup deep dive",
           "description": "1.5 hour of Deep dive into ControlUp",
-          "speakers": [
-            {
-              "name": "Sam Legrand",
-              "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
-            }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
         },
         {
           "id": "17-ai-hype-vs-reality-2026-edition-part-2",
@@ -697,14 +590,7 @@
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m"
             }
           ],
-          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JORGKT_.jpg/:/rs=w:480,cg:true",
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "room"
-            ]
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JORGKT_.jpg/:/rs=w:480,cg:true"
         },
         {
           "id": "17-euc-for-the-agentic-enterprise-workspace-as-a-secure-executi",
@@ -719,11 +605,7 @@
               "name": "Jeremy Ingram",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JIHD.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          ]
         },
         {
           "id": "17-notes-from-the-field-how-parallels-tackles-real-challenges",
@@ -764,14 +646,7 @@
               "name": "Ryan Ververs-Bijkerk",
               "bio": "Technologist at GO-INIT, Ryan is a self-employed Technologist at GO-INIT focused on the EUC and Code area. Ryan is primarily focusing on the user experience in centralized desktop environments. With his development skills, Ryan is capable of adapting quickly to customers’ needs by having an agile mindset. Ryan is a bit lazy, yes lazy but in a good way. Ryan is all about automation as he is not made for repeating tasks."
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "room"
-            ]
-          }
+          ]
         },
         {
           "id": "17-unwelding-the-endpoint-apps-off-the-image-windows-off-the-ha",
@@ -787,15 +662,7 @@
               "bio": "Jason is a longtime member of the end-user computing community, technologist, advisor, and speaker with nearly three decades of experience across EUC, virtualization, cloud, automation, and security. Over the years, he has been recognized through several industry and community programs, including Citrix Technology Professional (CTP), VMware vExpert and EUC Champion, among others. Jason has worked with hundreds of enterprises around the world and has shared his experience at industry and community events across five continents.\n\nThroughout his career, Jason has remained closely involved with the EUC community, sharing practical experience and perspectives gained from working with customers, partners, and technology teams around the world. Today, he is also a product leader at Citrix, bringing both practitioner and product perspectives to the technologies he has spent much of his career working with.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JS-HD.png/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "time",
-              "room"
-            ]
-          }
+          ]
         },
         {
           "id": "17-the-next-wave-of-avd-and-windows-365-adoption-part-2",
@@ -812,11 +679,7 @@
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m"
             }
           ],
-          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m",
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-16T19:54:31Z"
-          }
+          "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m"
         },
         {
           "id": "17-engineering-an-ironman-ai-data-and-discipline-beyond-your-co",
@@ -835,14 +698,7 @@
               "name": "Ryan Ververs-Bijkerk",
               "bio": "Technologist at GO-INIT, Ryan is a self-employed Technologist at GO-INIT focused on the EUC and Code area. Ryan is primarily focusing on the user experience in centralized desktop environments. With his development skills, Ryan is capable of adapting quickly to customers’ needs by having an agile mindset. Ryan is a bit lazy, yes lazy but in a good way. Ryan is all about automation as he is not made for repeating tasks."
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "room"
-            ]
-          }
+          ]
         },
         {
           "id": "17-a-year-of-cvad-and-daas-part-2",
@@ -858,14 +714,7 @@
               "bio": "Jason is a longtime member of the end-user computing community, technologist, advisor, and speaker with nearly three decades of experience across EUC, virtualization, cloud, automation, and security. Over the years, he has been recognized through several industry and community programs, including Citrix Technology Professional (CTP), VMware vExpert and EUC Champion, among others. Jason has worked with hundreds of enterprises around the world and has shared his experience at industry and community events across five continents.\n\nThroughout his career, Jason has remained closely involved with the EUC community, sharing practical experience and perspectives gained from working with customers, partners, and technology teams around the world. Today, he is also a product leader at Citrix, bringing both practitioner and product perspectives to the technologies he has spent much of his career working with.",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JS-HD.png/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "time"
-            ]
-          }
+          ]
         },
         {
           "id": "17-ai-home-with-hardware-you-probably-can-t-afford",
@@ -881,15 +730,7 @@
               "bio": "Saša is Lead Enterprise Architect at BWI GmbH and part of the architecture management team. He spends most of his time with application delivery, infrastructure, and infrastructure management projects. Saša started his journey in server-based computing space during his bachelor thesis with first contact with virtualisation technology on GSX 1.0 an ESX 1.0 Beta. E2EVC has had a big impact on his career since 2005 and is proud (Alex please fill here my actual achievement) of E2EVC. Is easy to grow among gorgeous people. Always happy and grateful for the opportunity to present on E2EVC. Works for living, happily married, father of two teenagers. In his spare time Saša is Basketball trainer in 5th German basketball league and is heavily trying to connect with his kids (teenagers are not easy to connect to).",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.PNG/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "updated",
-            "at": "2026-10-16T19:54:31Z",
-            "what": [
-              "time",
-              "room"
-            ]
-          }
+          ]
         },
         {
           "id": "17-inside-device-app-redirection-how-remoting-protocols-move-th",
@@ -905,11 +746,7 @@
               "bio": "has over 25 years of experience in EUC, VDI, remote computing, and desktop operating systems, with a background spanning Citrix, VMware, AWS, and Microsoft. His work focuses on rem LinkedIn: https://www.linkedin.com/in/dgundarev/",
               "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/DG-1235362.jpg/:/rs=w:240,h:240,cg:true,m"
             }
-          ],
-          "changed": {
-            "kind": "new",
-            "at": "2026-10-17T10:35:26Z"
-          }
+          ]
         }
       ]
     },
@@ -949,121 +786,33 @@
       ]
     }
   ],
-  "removed": [
-    {
-      "at": "2026-10-17T10:35:26Z",
-      "date": "2026-10-17",
-      "title": "Stop Giving AI Agents Your Desktop (Part 2)",
-      "start": "16:40",
-      "room": "Room 2"
-    },
-    {
-      "at": "2026-10-16T19:54:31Z",
-      "date": "2026-10-17",
-      "title": "Building Your Own Remote Protocol Extensions: A Practical Guide to Plugins and Virtual CH",
-      "start": "12:10",
-      "room": "Room 1"
-    },
-    {
-      "at": "2026-10-16T19:54:31Z",
-      "date": "2026-10-17",
-      "title": "EUC for the Agentic Enterprise - The Workspace as a Secure Execution Layer for Agentic AI (intro)",
-      "start": "16:00",
-      "room": "Room 2"
-    },
-    {
-      "at": "2026-10-16T19:54:31Z",
-      "date": "2026-10-17",
-      "title": "CTX Profile Container vs. FSLogix – New Features, Field War Stories, and What Really Changed",
-      "start": "12:10",
-      "room": "Room 3"
-    },
-    {
-      "at": "2026-10-16T19:54:31Z",
-      "date": "2026-10-17",
-      "title": "How Remoting Protocols Move the World Across the Wire",
-      "start": "11:20",
-      "room": "Room 1"
-    },
-    {
-      "at": "2026-10-16T12:00:58Z",
-      "date": "2026-10-16",
-      "title": "Bye-Bye FAS! Achieving Pure Citrix SSO with Netscaler and Entra ID (intro)",
-      "start": "14:05"
-    },
-    {
-      "at": "2026-10-16T12:00:58Z",
-      "date": "2026-10-16",
-      "title": "When Private Equity Hijacks Your IT Budget: How We Escaped a 12K Seat EUC Renewal in 6 Months (intro",
-      "start": "13:40"
-    },
-    {
-      "at": "2026-10-16T10:20:14Z",
-      "date": "2026-10-16",
-      "title": "Enabling AI Agents to Operate Desktop Applications Like People (intro session)",
-      "start": "14:50"
-    },
-    {
-      "at": "2026-10-16T10:20:14Z",
-      "date": "2026-10-17",
-      "title": "AVD Hybrid: A bridge to the cloud, or Schrodinger's desktop? (intro session)",
-      "start": "16:00",
-      "room": "Room 1"
-    },
-    {
-      "at": "2026-10-16T10:20:14Z",
-      "date": "2026-10-17",
-      "title": "Mastering Hydra \u0026 Nerdio for AVD and W365 (Part 2)",
-      "start": "10:40",
-      "room": "Room 3"
-    },
-    {
-      "at": "2026-10-15T12:10:21Z",
-      "date": "2026-10-16",
-      "title": "Deep-Dive: Mastering Hydra \u0026 Nerdio for Azure Virtual Desktop and Windows 365 (intro session)",
-      "start": "12:50"
-    },
-    {
-      "at": "2026-10-15T12:10:21Z",
-      "date": "2026-10-16",
-      "title": "AVD Hybrid: A bridge to the cloud, or Schrodinger's desktop? (intro session)",
-      "start": "14:50"
-    }
-  ],
   "info": {
     "brand": "E2E EUCDEX.Ai",
     "about": [
-      "The Experts 2 Experts EUCDEX.Ai conference (formerly known as E2EVC/ E2EMVC / PubForum) is a global series of non-commercial events within the end user computing community. Our primary objective is to convene top server based computing, virtualization, cloud, onprem and end user computing experts for knowledge exchange and networking. EUCDEX.Ai offers a packed weekend featuring presentations, Master Classes, and discussions led by virtualization vendors' product teams and independent industry experts.",
+      "The Experts 2 Experts EUCDEX.Ai conference (formerly known as E2EVC/ E2EMVC / PubForum) is a global series of non-commercial events within the end user computing community. Our primary objective is to convene top server based computing, virtualization, cloud, on prem and end user computing experts for knowledge exchange and networking. EUCDEX.Ai offers a packed weekend featuring presentations, Master Classes, and discussions led by virtualization vendors' product teams and independent industry experts.",
       "After hosting over 60 successful events, commencing in August 2003 with just 4 participants, E2EMVC has evolved into a renowned event with approximately 200 attendees from over 25 countries. Over the past two decades, our conferences have been held in various cities worldwide, including Athens, London, Copenhagen, Amsterdam, Barcelona, Berlin, Brussels, Cape Town, Frankfurt, Dublin, Orlando, Paris, Prague, Las Vegas, Los Angeles, Madrid, Montreal, Munich, New York, Nice, Lisbon, Rome, Hamburg, Hong Kong, Singapore, Sydney, Tokyo, Tel Aviv, and Vienna. Each event typically features 40 - 50 sessions covering server, application, desktop, and storage virtualization, showcasing products from industry leaders such as Microsoft, Parallels, VMware, Citrix, and others.",
       "More than 50 virtualization experts from the community share their insights on the industry's current landscape. Many prominent figures in the virtualization sector have participated in our events in the past or continue to do so. The success of this event is attributed to the attendees, presenters, and sponsors who contribute to its success."
     ],
-    "event": {
-      "title": "(E2E) EUCDEX.Ai MALTA, October 16 - 18, 2026",
-      "details": [
-        "In case you have any questions about your existing registration please contact us CONFEU @ EUCDEXAI.COM."
-      ],
-      "terms": [
-        "The Registration Fee is non refundable.",
-        "In case you are unable to attend the Event you booked you can use your UNUSED ticket in the next 2 events after the one you registered for. So, say you bought a ticket for 2026 MALTA event. If you skip or unable to attend NICE 2027 you can still use the ticket for MILANO 2027 OR BRUSSELS 2028 IN EUROPE. There are no further extensions to that.",
-        "By signing to the event you agree to follow Health and Safety advisory from the Organizers. In case you are unable to attend the event you have registered for, you MUST notify the organizers at least 2 weeks before planned event start, that you are unable to attend. Otherwise your ticket will expire with the event you have registered for. No exceptions.",
-        "The Management of EUCDEX.Ai reserves the right to refuse admission, with full registration fee refund."
-      ]
-    },
     "diamondSponsors": [
       {
         "name": "AWS End User Computing",
-        "url": "https://aws.amazon.com/products/end-user-computing/",
+        "url": "https://aws.amazon.com/workspaces/",
         "logo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/AWSB.png/:/rs=w:480,cg:true"
       },
       {
         "name": "ControlUp",
-        "url": "https://www.controlup.com/company/about-us/",
-        "logo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/controlup.png/:/rs=w:480,cg:true"
+        "url": "https://www.controlup.com",
+        "logo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/CUP.jpg/:/rs=w:480,cg:true"
       },
       {
         "name": "Parallels",
         "url": "https://www.parallels.com/products/ras/remote-application-server/",
         "logo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/Parallels_B.png/:/rs=w:480,cg:true"
+      },
+      {
+        "name": "Onedesktop",
+        "url": "https://onedesktop.co/",
+        "logo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/OneDesktop.png/:/rs=w:480,cg:true"
       }
     ],
     "featuredSponsors": [
@@ -1096,72 +845,9 @@
         "text": "EUC Score by Dr. Benny Tritsch IT Consulting. Your Ultimate Guide to EUC Performance Tests and Digital Employee Experience (DEX) Analysis. Measuring perceived remote end-user experience in an organized, valid and repeatable way."
       }
     ],
-    "panel": [
-      {
-        "name": "Eugene Kalayev",
-        "bio": "Eugene is ControlUp old-timer, deeply involved in planning and executing the product's technological vision. His areas of expertise include virtualization, cloud computing, Windows Server, PowerShell, VDI. Eugene has extensive experience in training IT professionals, and holds various industry certifications from Microsoft, Citrix, Cisco, Splunk and the Scrum Alliance, as well as a Master's degree in Social and Organizational Psychology.\n\nLinkedIn: https://www.linkedin.com /in/ eugenekalayev",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/EKHD.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Kristin Brown",
-        "role": "Ai Panel Moderator",
-        "bio": "Kristin has 20 years of tech industry experience across sales, partner management, product management, marketing, and leadership roles. She has developed domain expertise in printing, enterprise mobility management, digital experience creation, and eCommerce. At Go Autonomous, the leader in Autonomous Commerce for B2B organizations, she leads the global partner ecosystem strategy and program. She is passionate about innovative technologies, including AI, and how they drive efficiency and growth.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/KB-HD.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Chris Twiest",
-        "bio": "Chris Twiest is the Solution Innovation Manager at ControlUp, where he leads the Innovation Guild — a cross-functional initiative focused on developing creative solutions for real-world customer challenges. With two decades of experience in managing, creating, and automating workspace environments, Chris combines deep technical expertise with a passion for building practical, scalable tools. In his role, he drives innovation across ControlUp’s platform by designing and prototyping new features, building in-product script libraries, and collaborating closely with customers, product managers, and the community. Chris is also a frequent blogger, speaker, and advocate for turning complex problems into streamlined workflows.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/ChrisT-HD.webp/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Netanel Ofri",
-        "bio": "Netanel has worked as an Engineering Manager for ControlUp since 2022, and prior to that as a Full-Stack Developer since 2015. Netanel's primary responsibility is developing The ControlUp DEX AI chat assistant.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/NatO-HD.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Samuel Legrand",
-        "bio": "Sam is Field CTO International at ControlUp, covering everything outside the Americas. Over 8 years at the company, he's moved from Presales in South EMEA into a role spanning deal support, competitive strategy, and partner enablement, always with a hands-on approach to the platform itself.\n\nBased in Marbella, Spain, Sam is French-speaking and gets by just fine in Spanish. He loves traveling and discovering new places, with a growing list of destinations still to tick off. Outside of work, he's kept on his toes by his daughter Erika, who tends to be right more often than he'd like to admit.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SM.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Jason Samuel",
-        "bio": "Jason is a longtime member of the end-user computing community, technologist, advisor, and speaker with nearly three decades of experience across EUC, virtualization, cloud, automation, and security.\n\nOver the years, he has been recognized through several industry and community programs, including Citrix Technology Professional (CTP), VMware vExpert and EUC Champion, among others. Jason has worked with hundreds of enterprises around the world and has shared his experience at industry and community events across five continents.\n\nThroughout his career, Jason has remained closely involved with the EUC community, sharing practical experience and perspectives gained from working with customers, partners, and technology teams around the world. Today, he is also a product leader at Citrix, bringing both practitioner and product perspectives to the technologies he has spent much of his career working with.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JS-HD.png/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Alex Cooper",
-        "bio": "Alex is the spiritual organizer of PubForum, E2EMVC, E2EMVC and what ever other names will follow. Alex has been Microsoft, Citrix, VMware and Netware instructor, trainer and architect for over 30 years and helped many thousand professionals around the globe to get their Mainframe, SBC, EUC knowledge up to speed. As well as helping many small, midsize and big multinational companies to architect, design and implement digital user experience, virtualization and cloud solutions.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/SIHD.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "James O'Regan",
-        "bio": "James is a Product Marketing Manager and Community Lead at Liquidware, bringing 21 years of End User Computing (EUC) experience across the realities of desktops, VDI, and the day-to-day grind of keeping users productive.\n\nHe combines deep technical credibility with commercial storytelling: turning complex EUC challenges into clear messaging that resonates with IT teams, leaders, and partners.\n\nHe is active in the wider EUC community, regularly collaborating with peers across the industry and speaking at events such as E2EVC.\n\nIn February 2024, James and Gerjon Kunst launched an AI podcast: The Impact of AI: Explored. The goal is simple: cut through the hype, translate what’s real into plain language, and help IT and EUC professionals make better decisions about AI based on practical experience, not vendor noise.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/JO_HD.png/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Andrew Morgan",
-        "bio": "Andrew came to AWS in 2019 from a large datacenter environment where he specialized VMware, Cisco UCS, and automation. His AWS career began on the Windows team in Premium Support. By 2020, he was the Lead Subject Matter Expert on Amazon WorkSpaces. He then transitioned to a Solutions Architecture role specializing in End User Computing (EUC). Through his work on EUC services, he developed a passion for the DCV streaming protocol. In 2022, he started his current role as the DCV Developer Advocate.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/AWM.png/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Denis Gundarev",
-        "bio": "Denis has over 25 years of experience in EUC, VDI, remote computing, and desktop operating systems, with a background spanning Citrix, VMware, AWS, and Microsoft.\n\nHis work focuses on remoting protocols, session infrastructure, graphics, SDKs, and computer-use agents, especially making desktop environments reliable for both humans and AI.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/DG-1235362.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Douglas Brown",
-        "bio": "Douglas is the Vice President of Community at ControlUp responsible for energizing ControlUp's partners and partners through building and growing the new ControlUp Community. Before ControlUp, Douglas Brown was the Vice President of Community at IGEL Technology. Mr. Brown built and grew the IGEL Community from zero to 9,000 members and 330,000 messages posted, making it the most active community in End-User Computing. Douglas was also responsible for the IGEL VIP Program, managing over 45 IGEL experts and visionaries. He has headed up the Technical Publications team with the goal is better organizing and prioritizing quality content. Prior, Douglas was the Global Technology Evangelist, traveling the world to share the IGEL story. Mr. Brown was the Founder of DABCC, Inc. Doug has more than 25 years of experience in virtualization, cloud, and end-user computing technologies and markets. DABCC is the first and most visited website dedicated to all elements of the end-user computing. Industry. Prior to DABCC, Doug worked at Citrix Systems, Inc. as a Senior Systems Engineer from 2001 to 2004, where he developed the leading Citrix deployment system, \"Methodology in a Box,\" which has more than a million downloads. Additionally, his peers and management at Citrix named Doug Systems Engineer of the Year in 2002. From 2005 to 2016, Doug was awarded the Microsoft Most Valuable Professional (MVP) by Microsoft Corporation for his contributions to the industry. He has also been acknowledged with the Citrix Technology Professional (CTP) and VMware vEXPERT awards for his continued support in the IT community. Doug speaks at leading industry events and has been a prolific author over the past 20 years.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/DB-HD.jpg/:/rs=w:240,h:240,cg:true,m"
-      },
-      {
-        "name": "Michael Shuster",
-        "bio": "Michael is CEO of Ferroque Systems, where his team helps organizations modernize complex IT environments while continuing his lifelong battle against scope creep, vendor nonsense, and his own inbox. Equal parts technologist, strategist, and professionally overcommitted raccoon, he brings deep expertise and the unsettling confidence of someone who has read too many enterprise architecture documents and seriously believes he is important.",
-        "photo": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/IMG_9906.JPG/:/rs=w:240,h:240,cg:true,m"
-      }
-    ],
     "upcoming": [
       {
-        "title": "EUCDEX.Ai NICE",
+        "title": "EUCDEX.Ai 2027 NICE",
         "lines": [
           "9 - 11 April 2027",
           "Nice, France",
@@ -1171,19 +857,37 @@
         "image": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/FR-a3d536c.jpg/:/rs=w:480,cg:true"
       },
       {
-        "title": "EUCDEX.Ai MILANO",
+        "title": "EUCDEX.Ai 2027 MILANO",
         "lines": [
-          "October 2027",
+          "October 15 - 17, 2027",
           "Milan, Italy",
           "Registration starts April 2027"
         ],
         "image": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/IT.png/:/rs=w:480,cg:true"
+      },
+      {
+        "title": "EUCDEX.Ai 2028 BRUSSELS",
+        "lines": [
+          "April, 2028",
+          "Brussels, Belgium",
+          "Registration starts October 2027"
+        ],
+        "image": "https://img1.wsimg.com/isteam/ip/a1ec2209-a4a4-459d-bfbe-2961eac6afb8/BE.png/:/rs=w:480,cg:true"
       }
     ],
     "offer": {
-      "title": "Register for E2E EUCDEX.Ai in Nice, France on April 9 - 11, 2027. Super Early BIRD @449EUR",
+      "title": "Register for E2E EUCDEX.Ai in Nice, France on April 8 - 11,",
       "lines": [
-        "The venue place will be announced in November 2026.",
+        "Amazon WorkSpaces makes it easy to deliver secure, cloud-based desktops to your team—wherever work happens. Simplify deployment and management while giving employees flexible access to the tools they need across locations and devices. With Amazon WorkSpaces, you can scale your virtual desktop experience to meet changing business needs.",
+        "ControlUp helps IT teams deliver a smoother, more reliable digital experience across desktops, apps, and devices. Its platform brings together real-time visibility, proactive troubleshooting, and automation to catch and resolve issues before they disrupt employees. With ControlUp, organizations can simplify IT operations and keep people productive wherever they work",
+        "Parallels empowers businesses to deliver the apps and desktops people need—securely, seamlessly, and across devices. With Parallels RAS, organizations can simplify remote access and support flexible work from on-premises, hybrid, or cloud environments. It’s a smarter way to help teams stay connected and productive.",
+        "OneDesktop aims to simplify something that somehow became complex: giving your users access to what they need, where they need it. Be it a virtual desktop (no matter where it lives) or a physical one (macOS and Linux, you are welcome too). All that while still managing your AVD fleet, maximizing its performance while minimizing its costs. Yes, the future, today.",
+        "In case you have any questions about your existing registration please contact us CONFEU @ EUCDEXAI.COM.",
+        "T \u0026 C",
+        "The Registration Fee is non refundable.In case you are unable to attend the Event you booked you can use your UNUSED ticket at either of the next 2 events after the one you registered for. So, say you bought a ticket for 2027 NICE event. If you skip or unable to attend NICE 2027 you can still use the ticket for MILANO 2027 OR BRUSSELS 2028 IN EUROPE. There are no further extensions to that.",
+        "By signing to the event you agree to follow Health and Safety advisory from the Organizers. In case you are unable to attend the event you have registered for, you MUST notify the organizers at least 2 weeks before planned event start, that you are unable to attend. Otherwise your ticket will expire with the event you have registered for. No exceptions.",
+        "The Management of EUCDEX.Ai reserves the right to refuse admission, with full registration fee refund.",
+        "Venue Place: Novotel Nice Arénas Airport, 455 Promenade des Anglais, 06299 NICE, France",
         "The Super Early BIRD (449EUR) include:",
         "- Full conference Pass for The main conference on April 9 - 11, 2027",
         "- Master Class \"Ai in EUC III\" on April 8, 2027"
@@ -1191,9 +895,9 @@
     }
   },
   "event": {
-    "id": "2026-10-malta",
-    "name": "E2E EUCDEX.Ai Malta 2026",
-    "place": "Malta",
+    "id": "2026-10-event",
+    "name": "E2E EUCDEX.Ai Event 2026",
+    "place": "Event",
     "start": "2026-10-15",
     "end": "2026-10-18"
   }
