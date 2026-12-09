@@ -6,5 +6,13 @@
     "start": "2026-10-15",
     "end": "2026-10-18",
     "sessions": 48
+  },
+  {
+    "id": "2026-10-event",
+    "name": "E2E EUCDEX.Ai Event 2026",
+    "place": "Event",
+    "start": "2026-10-15",
+    "end": "2026-10-18",
+    "sessions": 48
   }
 ]
